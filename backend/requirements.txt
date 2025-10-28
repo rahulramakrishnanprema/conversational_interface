@@ -1,0 +1,20 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pymongo==4.6.0
+python-dotenv==1.0.0
+httpx==0.25.2
+pydantic==2.7.4
+python-multipart==0.0.6
+
+# LangChain and LangGraph for agent capabilities (Universal LLM support)
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langgraph>=0.0.50
+langchain-community>=0.0.20
+langchain-core>=0.1.40
+
+# Optional: Provider-specific packages (install if using that provider)
+# langchain-google-genai>=0.0.5  # For Google Gemini
+# langchain-anthropic>=0.0.5     # For Anthropic Claude
+# langchain-groq>=0.0.1          # For Groq (already works with OpenAI wrapper)
+
